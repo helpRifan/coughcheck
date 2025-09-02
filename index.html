@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cough Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Cough Analyzer</h1>
+        <p>This application uses a machine learning model to analyze your cough. Press "Start Analysis" and cough into your microphone.</p>
+
+        <button id="startButton">Start Analysis</button>
+
+        <div id="status">Press the button to start.</div>
+        <div id="result"></div>
+    </div>
+
+    <!-- TensorFlow.js -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script>
+
+    <!-- Meyda.js for audio feature extraction -->
+    <script src="https://cdn.jsdelivr.net/npm/meyda@5.6.3/dist/web/meyda.min.js"></script>
+
+    <!-- Your application script -->
+    <script src="script.js"></script>
+
+</body>
+</html>
